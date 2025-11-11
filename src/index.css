@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+html, body, #root { height: 100%; }
+
+body {
+  background: #FFFFFF;
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans";
+  color: #0B0F1A;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* тень вокруг геро-блока, как в макете */
+.shadow-hero {
+  box-shadow:
+    0 1px 0 0 #EDEFF3,
+    0 10px 26px 0 rgba(9, 18, 64, 0.06);
+}
